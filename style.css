@@ -2582,22 +2582,24 @@ Add two decorative corners around the text block */
 
 /* Styling for List */
 .photo-principles {
-  list-style: none;
-  padding: 0;
-  max-width: 50ch;
-  margin: 2rem auto 4rem;
-  text-align: center;
+    list-style: none;
+    padding: 0;
+    max-width: 50ch;
+    margin: 2rem auto 4rem;
+    text-align: center;
 }
 
 .photo-principles li {
-  margin-bottom: 1rem;
-  color: var(--color-muted);
+    margin-bottom: 1rem;
+    color: var(--color-muted);
+    font-style: italic;
 }
 
 .photo-principles li::before {
-  content: "✦";
-  color: var(--color-primary);
-  margin-right: .75rem;
+    content: "✦";
+    color: var(--color-primary);
+    margin-right: .75rem;
+    font-style: normal;
 }
 
 /* Keyboard accessibility
