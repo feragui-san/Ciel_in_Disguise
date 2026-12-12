@@ -1131,18 +1131,18 @@ section {
 ========================================================= */
 
 .home-philosophy {
-    text-align: center;
-    padding: 4rem 2rem;
+  text-align: center;
+  padding: 4rem 2rem;
 }
 
 .philosophy-quote {
-    max-width: 28ch;
-    margin: 0 auto;
-    font-family: var(--font-heading);
-    font-size:
-        clamp(1.4rem, 2vw, 1rem);
-    line-height: 1.8;
-    color: var(--color-text);
+  max-width: 28ch;
+  margin: 0 auto;
+  font-family: var(--font-heading);
+  font-size:
+    clamp(1.4rem, 2vw, 1rem);
+  line-height: 1.8;
+  color: var(--color-text);
 }
 
 /* =========================================================
@@ -2295,7 +2295,7 @@ Add two decorative corners around the text block */
 }
 
 .memory-4 {
- margin-right: 3rem;
+  margin-right: 3rem;
   margin-left: auto;
 }
 
@@ -2578,6 +2578,26 @@ Add two decorative corners around the text block */
   margin-left: auto;
   margin-right: auto;
   text-align: center;
+}
+
+/* Styling for List */
+.photo-principles {
+  list-style: none;
+  padding: 0;
+  max-width: 50ch;
+  margin: 2rem auto 4rem;
+  text-align: center;
+}
+
+.photo-principles li {
+  margin-bottom: 1rem;
+  color: var(--color-muted);
+}
+
+.photo-principles li::before {
+  content: "✦";
+  color: var(--color-primary);
+  margin-right: .75rem;
 }
 
 /* Keyboard accessibility
