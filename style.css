@@ -1126,6 +1126,24 @@ section {
   justify-content: center;
 }
 
+/* =========================================================
+   A Note From Fer
+========================================================= */
+
+.home-philosophy {
+    text-align: center;
+    padding: 4rem 2rem;
+}
+
+.philosophy-quote {
+    max-width: 28ch;
+    margin: 0 auto;
+    font-family: var(--font-heading);
+    font-size:
+        clamp(1.4rem, 2vw, 1rem);
+    line-height: 1.8;
+    color: var(--color-text);
+}
 
 /* =========================================================
    HOME PAGE CARDS
