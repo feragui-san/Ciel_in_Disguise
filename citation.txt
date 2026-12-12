@@ -281,6 +281,26 @@ What I Did:
 - Improved consistency between pages.
 - Connected recurring themes of memory, reflection, heaven, photography, and storytelling throughout the website.
 
+//JavaScript//
+AI: Microsoft Copilot
+
+Prompt:
+"How can I make the image clickable?"
+Date: 11/30/26
+
+What I did: 
+Modified the JavaScript code and learn why it works, and modified the text. 
+
+Created by Fer with Microsoft Copilot assistance.
+Date: 12/11/2026
+
+Prompt:
+"How can I make a photo change into another photo
+when a visitor taps it on my photography website?"
+
+What I did: 
+The code was modified and implemented by Fer
+to allow the Storytelling image to switch between
 
 //Final Statement//
 AI Use Statement
