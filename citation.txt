@@ -280,3 +280,10 @@ What I Did:
 - Added celestial-inspired visual elements.
 - Improved consistency between pages.
 - Connected recurring themes of memory, reflection, heaven, photography, and storytelling throughout the website.
+
+
+//Final Statement//
+AI Use Statement
+Artificial intelligence tools were used throughout the development of this website as learning and brainstorming aids. Microsoft Copilot, ChatGPT, Claude, and Gemini were used to help troubleshoot HTML and CSS issues, improve accessibility, generate ideas for layouts and visual hierarchy, refine written content, and provide feedback on design decisions.
+All photography, original written content, creative direction, coding decisions, page organization, images, and final implementation were completed, edited, reviewed, and approved by Fer. AI-generated suggestions were adapted and modified to fit the goals, themes, and requirements of the project.
+Project created by Fer Santos Aguilera for ITD 110.
